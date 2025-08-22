@@ -1,18 +1,19 @@
 import React from 'react'
 import { Routes, Route } from 'react-router-dom'
-import Navbar from './components/Navbar'
+import Layout from './components/Layout'
 import Home from './pages/Home'
 import EducationalResources from './pages/EducationalResources'
+import Dashboard from './pages/Dashboard'
 
 const App: React.FC = () => {
   return (
-    <div className="min-h-screen">
-      <Navbar />
+    <Layout>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/education" element={<EducationalResources />} />
+        <Route path="/dashboard" element={<Dashboard />} />
       </Routes>
-    </div>
+    </Layout>
   )
 }
 
